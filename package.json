@@ -1,0 +1,37 @@
+{
+  "name": "munzir_hossain",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@calcom/embed-react": "^1.5.3",
+    "@heroicons/react": "^2.1.1",
+    "@next/third-parties": "^14.1.0",
+    "@notionhq/client": "^4.0.2",
+    "bcryptjs": "^2.4.3",
+    "framer-motion": "^10.16.16",
+    "highlight": "^0.2.4",
+    "next": "^14.2.32",
+    "next-auth": "^5.0.0-beta.3",
+    "react": "^18.2.0",
+    "react-countup": "^6.5.0",
+    "react-dom": "^18.2.0",
+    "react-fast-marquee": "^1.6.2",
+    "react-type-animation": "^3.2.0",
+    "sass": "^1.70.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.11.5",
+    "@types/react": "18.2.48",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "^14.0.4",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0"
+  }
+}
